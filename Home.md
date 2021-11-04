@@ -1,5 +1,3 @@
 Welcome to the PLC wiki!
 
-Table of contents:
-
-PAGE 2: Command support and help
+Look at the other pages to find what you need. well IF its there
