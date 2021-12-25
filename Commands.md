@@ -8,33 +8,61 @@ Ok now for the commands and preset names \ aliases
 
 DESCRIPTIONS COMEING SOON
 
-k [plr]
+**k [plr]**
 
-loopkill / lk [plr]
+Kills [plr]
 
-unloopkill / unlk [plr]
+**loopkill / lk [plr]**
 
-tk / tkill [plr]
+Loop kills [plr]
 
-pteamcolor / teamc / tc [brickcolor / id]
+**unloopkill / unlk [plr]**
 
-pteam / t [team]
+Unloopkills [plr]
 
-crash
+**tk / tkill [plr]**
 
-getgun / gun / item / get [gun name]
+Kills [plr] with teleporting (team kill)
 
-hardrespawn / hre
+**pteamcolor / teamc / tc [brickcolor / id / random]**
 
-auto / autore / autorespawn [on/off]
+Changes your team color to [brickcolor / id] or gets a [random] color
 
-arua / killarua / ka [on/off]
+**pteam / t [team]**
 
-fastpunch / superpunch / fp [multiplier]
+Changes your team to [team]
 
-superfastpunch / fastsuperpunch / sfp [multiplier]
+**crash**
 
-armorgod / agod
+Crashes every other client
+
+**getgun / gun / item / get [gun name]**
+
+Gives you a [gun name]
+
+**hardrespawn / hre**
+
+Respawns you like natural respawning
+
+**auto / autore / autorespawn [on/off]**
+
+Turns auto respawn [on/off]
+
+**arua / killarua / ka [on/off]**
+
+Turns kill arua [on/off]
+
+**fastpunch / superpunch / fp [multiplier]**
+
+Gives you a better punch with [multiplier] (multiplied by 11)
+
+**superfastpunch / fastsuperpunch / sfp [multiplier]**
+
+Gives you a super fast punch with [multiplier] (multiplied by 11)
+
+**armorgod / agod**
+
+Heals you with armor when damaged (guard only)
 
 criminal / crim [plr]
 
