@@ -1,3 +1,9 @@
 Welcome to the PLC wiki!
 
-Look at the other pages to find what you need. well IF its there
+PLC should be one of the top scripts for prison life!
+
+**If you know how to use it.**
+
+This wiki should help you use PLC properly.
+
+Let's get started!
