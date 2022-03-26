@@ -14,6 +14,8 @@ It should download PLC and then give you this menu:
 
 ![image](https://user-images.githubusercontent.com/66704899/160222389-9252b002-cd74-4207-87c5-ab988addf9df.png)
 
+You can now press **Close** if you want to.
+
 If you don't have **Infinite Yield** then you can get it here from this link: [Infinite Yield](https://infinite.yiff.gg/Download.html)
 
 I'd recommend clicking on **Loadstring** below **INFINITE YIELD FE**.
@@ -37,3 +39,5 @@ Then to view the commands, scroll down on the menu below **PRISON ADMIN**
 ![image](https://user-images.githubusercontent.com/66704899/160222576-6b7287cb-ec60-4f6b-9b38-7a7315e2a026.png)
 
 Don't confuse the Infinite Yield commands with the PLC ones. For example, the bring from PLC is **pbring** but the bring from Infinite Yield is **bring**
+
+**Have fun exploring the commands!**
