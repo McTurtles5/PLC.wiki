@@ -5,37 +5,37 @@ Welcome to the PLC wiki!
 - Affected commands
 
 PATCHED COMMANDS:
-getgun
-spamarrest
-crim
-car
-pteleport
-pteamcolor
-gaming
-fastcriminal
-armorgod
-autorespawn
-skydive
-lockdown
-key
-hardrespawn
-tase
-prespawn
-pbring
-pteam
+getgun,
+spamarrest,
+crim,
+car,
+pteleport,
+pteamcolor,
+gaming,
+fastcriminal,
+armorgod,
+autorespawn,
+skydive,
+lockdown,
+key,
+hardrespawn,
+tase,
+prespawn,
+pbring,
+pteam,
 loadout
 
 REMINGTON REQUIRED:
-virus
-loopkill
-killcar
-giveaura
-clickkill
+virus,
+loopkill,
+killcar,
+giveaura,
+clickkill,
 akill
 
 AK-47 REQUIRED:
-spike
-timeout
+spike,
+timeout,
 crash
 
 GUARD TEAM REQUIRED:
