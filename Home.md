@@ -1,5 +1,7 @@
 Welcome to the PLC wiki!
 
+- Pay attention to **bold** words or phrases
+
 # NOTICE!
 - Prison life has added an anticheat and PLC has been mostly patched
 - Affected commands
@@ -40,9 +42,5 @@ crash
 
 GUARD TEAM REQUIRED:
 loot
-
-#
-
-- Pay attention to **bold** words or phrases
 
 # (WIP)
